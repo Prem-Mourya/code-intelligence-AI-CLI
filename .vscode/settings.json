@@ -1,0 +1,13 @@
+{
+    "workbench.colorCustomizations": {
+        "panel.border": "#2a5d4c",
+        "sash.hoverBorder": "#2a5d4c",
+        "sideBar.border": "#2a5d4c",
+        "statusBar.background": "#1a3a2f",
+        "statusBar.foreground": "#e7e7e7",
+        "statusBarItem.hoverBackground": "#2a5d4c",
+        "statusBarItem.remoteBackground": "#1a3a2f",
+        "statusBarItem.remoteForeground": "#e7e7e7",
+        "tab.activeBorder": "#2a5d4c"
+    }
+}
